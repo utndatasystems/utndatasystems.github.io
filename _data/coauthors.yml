@@ -277,3 +277,15 @@
 "edmondson":
   - firstname: ["Macallyster", "Macallyster Edmondson"]
     url: https://www.linkedin.com/in/macallyster-edmondson-094049334/
+
+"sternberg":
+  - firstname: ["Robin", "Robin Sternberg"]
+    url: https://www.linkedin.com/in/robin-sternberg/
+
+"horn":
+  - firstname: ["Dominik", "Dominik Horn"]
+    url: https://scholar.google.com/citations?user=08PZJecAAAAJ&hl=de
+
+"pfeil":
+  - firstname: ["Pascal", "Pascal Pfeil"]
+    url: https://scholar.google.com/citations?user=0Gxxpb0AAAAJ&hl=en
