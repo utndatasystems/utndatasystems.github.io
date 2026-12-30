@@ -289,3 +289,11 @@
 "pfeil":
   - firstname: ["Pascal", "Pascal Pfeil"]
     url: https://scholar.google.com/citations?user=0Gxxpb0AAAAJ&hl=en
+
+"oltean":
+  - firstname: ["Alexandru", "Alexandru Oltean"]
+    url: https://alexoltean61.github.io/
+
+"rusu":
+  - firstname: ["Cristian", "Cristian Rusu"]
+    url: https://cs.unibuc.ro/~crusu/
