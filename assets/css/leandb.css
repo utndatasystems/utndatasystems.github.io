@@ -1,0 +1,151 @@
+.justified-prose > p {
+  text-align: justify;
+  hyphens: auto;
+}
+
+blockquote.leandb-note {
+  font-size: inherit;
+}
+
+.language-lean .lean-keyword {
+  color: #204a87;
+  font-weight: 600;
+}
+
+.language-lean .lean-operator {
+  color: #9b4700;
+}
+
+.language-lean code {
+  counter-reset: lean-line;
+}
+
+.language-lean .lean-line::before {
+  counter-increment: lean-line;
+  content: counter(lean-line);
+  display: inline-block;
+  margin-inline-end: 0.75ch;
+  user-select: none;
+}
+
+:is(.language-rust, .language-sql) > .highlight > pre,
+.language-lean > pre {
+  padding-inline-start: 0.5rem;
+}
+
+:is(.language-rust, .language-sql) .rouge-table {
+  border-collapse: collapse;
+}
+
+:is(.language-rust, .language-sql) .rouge-table td {
+  border: 0;
+  padding: 0;
+  font-size: inherit;
+}
+
+:is(.language-rust, .language-sql) .rouge-table td.gutter {
+  padding-inline-end: 1ch;
+}
+
+:is(.language-rust, .language-sql) .rouge-table pre {
+  margin: 0;
+  padding: 0;
+}
+
+:is(.language-rust, .language-sql) .rouge-table .gutter pre,
+.language-lean .lean-line::before {
+  width: 2ch;
+  color: var(--global-text-color-light);
+  text-align: end;
+}
+
+.leandb-diagram {
+  position: relative;
+  overflow: hidden;
+}
+
+.leandb-diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.leandb-hotspot {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  border-radius: 0.25rem;
+  background: transparent;
+  cursor: pointer;
+}
+
+.leandb-hotspot[data-snippet="leandb-query-sql"] {
+  inset: 21% 88.5% 64% 4.3%;
+}
+
+.leandb-hotspot[data-snippet="leandb-query-fo"] {
+  inset: 3% 66.5% 82% 20%;
+}
+
+.leandb-hotspot[data-snippet="leandb-query-rust"] {
+  inset: 36.5% 68.5% 43% 22%;
+}
+
+.leandb-hotspot[data-snippet="leandb-query-lean"] {
+  inset: 36.5% 41.5% 43% 47%;
+}
+
+.leandb-hotspot[data-snippet="leandb-query-lemma"] {
+  inset: 2% 5% 40% 67.5%;
+}
+
+.leandb-hotspot:hover,
+.leandb-hotspot:focus-visible {
+  z-index: 1;
+  outline: 2px solid var(--global-theme-color);
+  box-shadow:
+    0 3px 10px rgb(0 0 0 / 20%),
+    0 0 0 100vmax rgb(0 0 0 / 12%);
+}
+
+#leandb-snippet {
+  width: min(46rem, calc(100% - 2rem));
+  max-height: 85vh;
+  margin: auto;
+  padding: 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.5rem;
+  color: var(--global-text-color);
+  background: var(--global-bg-color);
+  overflow: auto;
+}
+
+#leandb-snippet::backdrop {
+  background: rgb(0 0 0 / 55%);
+}
+
+.leandb-snippet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.leandb-snippet-header form {
+  margin: 0;
+}
+
+.leandb-snippet-close {
+  padding: 0.375rem 0.625rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.375rem;
+}
+
+.leandb-benchmark {
+  overflow-x: auto;
+}
+
+.leandb-benchmark caption {
+  caption-side: bottom;
+}
